@@ -23,3 +23,4 @@ fpdf2
 # Additional tools
 roboflow
 supervision
+streamlit
