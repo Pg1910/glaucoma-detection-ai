@@ -6,6 +6,7 @@
 
 **GlaucFusion** is a dual-branch Vision Transformer framework designed for robust and generalizable glaucoma detection. By combining segmentation-aware and global image-based representations, it achieves high accuracy across multiple benchmark datasets.
 
+To Download the research paper draft -----> https://github.com/Pg1910/glaucoma-detection-ai/blob/main/glaucoma_detection_paper.pdf 
 ---
 
 ## Features
