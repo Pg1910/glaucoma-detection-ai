@@ -1,26 +1,21 @@
-# Core scientific and ML libraries
-numpy
-pytorch
-scikit-learn
-torchvision
-Pillow
-tqdm
-matplotlib
-seaborn
-scikit-image
-
-# Deep learning and augmentation
-albumentations
-albumentations[imgaug]
-torchmetrics
-segmentation-models-pytorch
-timm
-
-# Visualization and reporting
-gradio
-fpdf2
-
-# Additional tools
-roboflow
-supervision
-streamlit
+# Install torch first, from the index that suits your machine:
+#   NVIDIA GPU:  pip install torch==2.9.0 torchvision --index-url https://download.pytorch.org/whl/cu126
+#   CPU only:    pip install torch==2.9.0 torchvision --index-url https://download.pytorch.org/whl/cpu
+timm==1.0.32
+segmentation-models-pytorch==0.6.0
+albumentations==2.0.8
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
+fastapi==0.168.4
+uvicorn==0.58.0
+python-multipart==0.0.37
+reportlab==5.2.0
+pillow==13.0.0
+tqdm==4.70.2
+# development
+pytest==9.2.0
+httpx==0.29.0
+ruff

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+*.DS_Store
+.env
+.venv
+*.log
+.vscode/
+__results__/
+datasets/
+cdr_src/
+test_sets/
+cdr_src/
+cdr_src/
+test_sets/

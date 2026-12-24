@@ -1,0 +1,34 @@
+{"name": "local_only", "n_train": 11130, "n_val": 1565, "params_m": 21.99603, "config": {"backbone": "vit_small_patch14_reg4_dinov2.lvd142m", "global_size": 336, "local_size": 224, "hidden": 256, "dropout": 0.3, "drop_path": 0.1, "branch_dropout": 0.15, "gate_range": 1.0, "freeze_global": 4, "n_features": 8, "use_global": false, "use_local": true, "use_masks": true, "use_features": false}, "elapsed": 0.0}
+{"epoch": 1, "step": 200, "of": 695, "loss": 0.84589, "vram_gb": 1.46753, "elapsed": 41.3}
+{"epoch": 1, "step": 400, "of": 695, "loss": 0.78428, "vram_gb": 1.46753, "elapsed": 82.1}
+{"epoch": 1, "step": 600, "of": 695, "loss": 0.76072, "vram_gb": 1.46753, "elapsed": 121.9}
+{"epoch": 1, "train_loss": 0.74784, "val_macro_auc": 0.91447, "val_auc": 0.92234, "per_source": {"AIROGS": 0.956, "BEH": 0.764, "FIVES": 0.854, "ODIR": 0.938, "ORIGA": 0.904, "SJCHOI": 0.885}, "branches": {"local": 0.9145}, "gate": {"local": 1.0}, "best": true, "elapsed": 146.3}
+{"epoch": 2, "step": 200, "of": 695, "loss": 0.64228, "vram_gb": 1.46753, "elapsed": 185.5}
+{"epoch": 2, "step": 400, "of": 695, "loss": 0.63441, "vram_gb": 1.46753, "elapsed": 224.7}
+{"epoch": 2, "step": 600, "of": 695, "loss": 0.63052, "vram_gb": 1.46753, "elapsed": 263.9}
+{"epoch": 2, "train_loss": 0.62598, "val_macro_auc": 0.91697, "val_auc": 0.92783, "per_source": {"AIROGS": 0.965, "BEH": 0.76, "FIVES": 0.858, "ODIR": 0.943, "ORIGA": 0.894, "SJCHOI": 0.875}, "branches": {"local": 0.917}, "gate": {"local": 1.0}, "best": true, "elapsed": 288.3}
+{"epoch": 3, "step": 200, "of": 695, "loss": 0.62136, "vram_gb": 1.46753, "elapsed": 327.7}
+{"epoch": 3, "step": 400, "of": 695, "loss": 0.5924, "vram_gb": 1.46753, "elapsed": 366.9}
+{"epoch": 3, "step": 600, "of": 695, "loss": 0.58286, "vram_gb": 1.46753, "elapsed": 405.4}
+{"epoch": 3, "train_loss": 0.58714, "val_macro_auc": 0.92074, "val_auc": 0.93781, "per_source": {"AIROGS": 0.969, "BEH": 0.756, "FIVES": 0.857, "ODIR": 0.948, "ORIGA": 0.899, "SJCHOI": 0.882}, "branches": {"local": 0.9207}, "gate": {"local": 1.0}, "best": true, "elapsed": 430.1}
+{"epoch": 4, "step": 200, "of": 695, "loss": 0.57616, "vram_gb": 1.46753, "elapsed": 469.1}
+{"epoch": 4, "step": 400, "of": 695, "loss": 0.56954, "vram_gb": 1.46753, "elapsed": 507.9}
+{"epoch": 4, "step": 600, "of": 695, "loss": 0.55858, "vram_gb": 1.46753, "elapsed": 546.9}
+{"epoch": 4, "train_loss": 0.55419, "val_macro_auc": 0.92285, "val_auc": 0.94082, "per_source": {"AIROGS": 0.97, "BEH": 0.773, "FIVES": 0.845, "ODIR": 0.948, "ORIGA": 0.899, "SJCHOI": 0.9}, "branches": {"local": 0.9229}, "gate": {"local": 1.0}, "best": true, "elapsed": 571.3}
+{"epoch": 5, "step": 200, "of": 695, "loss": 0.53391, "vram_gb": 1.46753, "elapsed": 611.1}
+{"epoch": 5, "step": 400, "of": 695, "loss": 0.52918, "vram_gb": 1.46753, "elapsed": 649.5}
+{"epoch": 5, "step": 600, "of": 695, "loss": 0.5288, "vram_gb": 1.46753, "elapsed": 688.6}
+{"epoch": 5, "train_loss": 0.52486, "val_macro_auc": 0.9252, "val_auc": 0.94379, "per_source": {"AIROGS": 0.971, "BEH": 0.764, "FIVES": 0.849, "ODIR": 0.947, "ORIGA": 0.909, "SJCHOI": 0.917}, "branches": {"local": 0.9252}, "gate": {"local": 1.0}, "best": true, "elapsed": 713.2}
+{"epoch": 6, "step": 200, "of": 695, "loss": 0.51081, "vram_gb": 1.46753, "elapsed": 752.1}
+{"epoch": 6, "step": 400, "of": 695, "loss": 0.5104, "vram_gb": 1.46753, "elapsed": 791.4}
+{"epoch": 6, "step": 600, "of": 695, "loss": 0.50969, "vram_gb": 1.46753, "elapsed": 830.6}
+{"epoch": 6, "train_loss": 0.50988, "val_macro_auc": 0.92669, "val_auc": 0.94502, "per_source": {"AIROGS": 0.972, "BEH": 0.76, "FIVES": 0.841, "ODIR": 0.95, "ORIGA": 0.907, "SJCHOI": 0.936}, "branches": {"local": 0.9267}, "gate": {"local": 1.0}, "best": true, "elapsed": 855.2}
+{"epoch": 7, "step": 200, "of": 695, "loss": 0.49113, "vram_gb": 1.46753, "elapsed": 893.8}
+{"epoch": 7, "step": 400, "of": 695, "loss": 0.4942, "vram_gb": 1.46753, "elapsed": 932.7}
+{"epoch": 7, "step": 600, "of": 695, "loss": 0.49198, "vram_gb": 1.46753, "elapsed": 972.1}
+{"epoch": 7, "train_loss": 0.49379, "val_macro_auc": 0.92569, "val_auc": 0.94606, "per_source": {"AIROGS": 0.972, "BEH": 0.75, "FIVES": 0.843, "ODIR": 0.948, "ORIGA": 0.906, "SJCHOI": 0.939}, "branches": {"local": 0.9257}, "gate": {"local": 1.0}, "best": false, "elapsed": 996.2}
+{"epoch": 8, "step": 200, "of": 695, "loss": 0.50625, "vram_gb": 1.46753, "elapsed": 1035.6}
+{"epoch": 8, "step": 400, "of": 695, "loss": 0.49758, "vram_gb": 1.46753, "elapsed": 1075.5}
+{"epoch": 8, "step": 600, "of": 695, "loss": 0.49395, "vram_gb": 1.46753, "elapsed": 1114.6}
+{"epoch": 8, "train_loss": 0.48885, "val_macro_auc": 0.92529, "val_auc": 0.946, "per_source": {"AIROGS": 0.973, "BEH": 0.736, "FIVES": 0.845, "ODIR": 0.947, "ORIGA": 0.907, "SJCHOI": 0.946}, "branches": {"local": 0.9253}, "gate": {"local": 1.0}, "best": false, "elapsed": 1138.9}
+{"done": true, "best": 0.92669, "elapsed": 1138.9}

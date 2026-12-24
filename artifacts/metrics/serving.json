@@ -1,0 +1,10 @@
+{
+  "n": 100,
+  "refused_by_quality_gate": 0,
+  "score_mean_difference": 0.012362106228208521,
+  "score_largest_difference": 0.07855639410763621,
+  "score_correlation": 0.9982597928281873,
+  "vcdr_mean_difference": 0.010464575725555423,
+  "median_ms": 504.0,
+  "device": "cuda"
+}

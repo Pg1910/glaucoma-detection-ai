@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 140
+exclude = ["_original", ".venv", "data"]
+
+[tool.ruff.lint]
+select = ["F", "W", "B", "I"]
+# B008 is how FastAPI declares form fields. B023 and B905 flag deliberate, local uses.
+ignore = ["B008", "B023", "B905"]

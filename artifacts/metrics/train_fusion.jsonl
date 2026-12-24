@@ -1,0 +1,34 @@
+{"name": "fusion", "n_train": 11130, "n_val": 1565, "params_m": 43.99789, "config": {"backbone": "vit_small_patch14_reg4_dinov2.lvd142m", "global_size": 336, "local_size": 224, "hidden": 256, "dropout": 0.3, "drop_path": 0.1, "branch_dropout": 0.15, "gate_range": 1.0, "freeze_global": 4, "n_features": 8, "use_global": true, "use_local": true, "use_masks": true, "use_features": true}, "elapsed": 0.0}
+{"epoch": 1, "step": 200, "of": 695, "loss": 0.84323, "vram_gb": 3.12825, "elapsed": 74.2}
+{"epoch": 1, "step": 400, "of": 695, "loss": 0.78079, "vram_gb": 3.12825, "elapsed": 147.0}
+{"epoch": 1, "step": 600, "of": 695, "loss": 0.73852, "vram_gb": 3.12825, "elapsed": 219.8}
+{"epoch": 1, "train_loss": 0.71977, "val_macro_auc": 0.92262, "val_auc": 0.93921, "per_source": {"AIROGS": 0.971, "BEH": 0.764, "FIVES": 0.854, "ODIR": 0.947, "ORIGA": 0.9, "SJCHOI": 0.895}, "branches": {"global": 0.8901, "local": 0.9078, "biomarker": 0.91}, "gate": {"global": 0.3330000042915344, "local": 0.3330000042915344, "biomarker": 0.3330000042915344}, "best": true, "elapsed": 267.0}
+{"epoch": 2, "step": 200, "of": 695, "loss": 0.6422, "vram_gb": 3.23289, "elapsed": 340.0}
+{"epoch": 2, "step": 400, "of": 695, "loss": 0.62368, "vram_gb": 3.23289, "elapsed": 413.3}
+{"epoch": 2, "step": 600, "of": 695, "loss": 0.61325, "vram_gb": 3.23289, "elapsed": 487.6}
+{"epoch": 2, "train_loss": 0.6085, "val_macro_auc": 0.92684, "val_auc": 0.94207, "per_source": {"AIROGS": 0.975, "BEH": 0.753, "FIVES": 0.851, "ODIR": 0.951, "ORIGA": 0.905, "SJCHOI": 0.924}, "branches": {"global": 0.903, "local": 0.9055, "biomarker": 0.9099}, "gate": {"global": 0.3330000042915344, "local": 0.3330000042915344, "biomarker": 0.3330000042915344}, "best": true, "elapsed": 534.3}
+{"epoch": 3, "step": 200, "of": 695, "loss": 0.5531, "vram_gb": 3.23289, "elapsed": 607.9}
+{"epoch": 3, "step": 400, "of": 695, "loss": 0.55615, "vram_gb": 3.23289, "elapsed": 681.0}
+{"epoch": 3, "step": 600, "of": 695, "loss": 0.55603, "vram_gb": 3.23289, "elapsed": 754.7}
+{"epoch": 3, "train_loss": 0.55562, "val_macro_auc": 0.93248, "val_auc": 0.94853, "per_source": {"AIROGS": 0.978, "BEH": 0.759, "FIVES": 0.849, "ODIR": 0.957, "ORIGA": 0.913, "SJCHOI": 0.941}, "branches": {"global": 0.9165, "local": 0.9147, "biomarker": 0.9081}, "gate": {"global": 0.3330000042915344, "local": 0.3330000042915344, "biomarker": 0.3330000042915344}, "best": true, "elapsed": 801.5}
+{"epoch": 4, "step": 200, "of": 695, "loss": 0.55089, "vram_gb": 3.23289, "elapsed": 875.3}
+{"epoch": 4, "step": 400, "of": 695, "loss": 0.54674, "vram_gb": 3.23289, "elapsed": 948.9}
+{"epoch": 4, "step": 600, "of": 695, "loss": 0.53512, "vram_gb": 3.23289, "elapsed": 1023.1}
+{"epoch": 4, "train_loss": 0.53493, "val_macro_auc": 0.93253, "val_auc": 0.95062, "per_source": {"AIROGS": 0.979, "BEH": 0.756, "FIVES": 0.837, "ODIR": 0.958, "ORIGA": 0.904, "SJCHOI": 0.961}, "branches": {"global": 0.9184, "local": 0.9137, "biomarker": 0.9083}, "gate": {"global": 0.35499998927116394, "local": 0.289000004529953, "biomarker": 0.35600000619888306}, "best": true, "elapsed": 1069.8}
+{"epoch": 5, "step": 200, "of": 695, "loss": 0.49843, "vram_gb": 3.23289, "elapsed": 1143.7}
+{"epoch": 5, "step": 400, "of": 695, "loss": 0.50069, "vram_gb": 3.23289, "elapsed": 1217.5}
+{"epoch": 5, "step": 600, "of": 695, "loss": 0.50477, "vram_gb": 3.23289, "elapsed": 1290.2}
+{"epoch": 5, "train_loss": 0.50867, "val_macro_auc": 0.93443, "val_auc": 0.9531, "per_source": {"AIROGS": 0.979, "BEH": 0.75, "FIVES": 0.847, "ODIR": 0.957, "ORIGA": 0.919, "SJCHOI": 0.963}, "branches": {"global": 0.9188, "local": 0.9138, "biomarker": 0.9048}, "gate": {"global": 0.4650000035762787, "local": 0.21299999952316284, "biomarker": 0.32199999690055847}, "best": true, "elapsed": 1337.0}
+{"epoch": 6, "step": 200, "of": 695, "loss": 0.51041, "vram_gb": 3.23289, "elapsed": 1411.0}
+{"epoch": 6, "step": 400, "of": 695, "loss": 0.50439, "vram_gb": 3.23289, "elapsed": 1484.5}
+{"epoch": 6, "step": 600, "of": 695, "loss": 0.49656, "vram_gb": 3.23289, "elapsed": 1557.6}
+{"epoch": 6, "train_loss": 0.49822, "val_macro_auc": 0.93482, "val_auc": 0.95536, "per_source": {"AIROGS": 0.98, "BEH": 0.756, "FIVES": 0.835, "ODIR": 0.96, "ORIGA": 0.918, "SJCHOI": 0.961}, "branches": {"global": 0.9178, "local": 0.9187, "biomarker": 0.9022}, "gate": {"global": 0.4620000123977661, "local": 0.26499998569488525, "biomarker": 0.27300000190734863}, "best": true, "elapsed": 1604.7}
+{"epoch": 7, "step": 200, "of": 695, "loss": 0.4998, "vram_gb": 3.23289, "elapsed": 1678.6}
+{"epoch": 7, "step": 400, "of": 695, "loss": 0.49465, "vram_gb": 3.23289, "elapsed": 1752.4}
+{"epoch": 7, "step": 600, "of": 695, "loss": 0.49031, "vram_gb": 3.23289, "elapsed": 1826.5}
+{"epoch": 7, "train_loss": 0.48945, "val_macro_auc": 0.93328, "val_auc": 0.95563, "per_source": {"AIROGS": 0.981, "BEH": 0.741, "FIVES": 0.831, "ODIR": 0.958, "ORIGA": 0.92, "SJCHOI": 0.963}, "branches": {"global": 0.9179, "local": 0.9141, "biomarker": 0.9015}, "gate": {"global": 0.46700000762939453, "local": 0.28200000524520874, "biomarker": 0.25200000405311584}, "best": false, "elapsed": 1873.6}
+{"epoch": 8, "step": 200, "of": 695, "loss": 0.47845, "vram_gb": 3.23289, "elapsed": 1947.6}
+{"epoch": 8, "step": 400, "of": 695, "loss": 0.47475, "vram_gb": 3.23289, "elapsed": 2020.8}
+{"epoch": 8, "step": 600, "of": 695, "loss": 0.47443, "vram_gb": 3.23289, "elapsed": 2095.5}
+{"epoch": 8, "train_loss": 0.47791, "val_macro_auc": 0.93371, "val_auc": 0.95555, "per_source": {"AIROGS": 0.98, "BEH": 0.741, "FIVES": 0.835, "ODIR": 0.958, "ORIGA": 0.92, "SJCHOI": 0.963}, "branches": {"global": 0.9175, "local": 0.9138, "biomarker": 0.902}, "gate": {"global": 0.4650000035762787, "local": 0.296999990940094, "biomarker": 0.23800000548362732}, "best": false, "elapsed": 2142.5}
+{"done": true, "best": 0.93482, "elapsed": 2142.5}

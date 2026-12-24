@@ -1,0 +1,13 @@
+{"stage": "locate", "n_train": 1479, "n_val": 251, "sources": {"G1020": 712, "ORIGA": 455, "REFUGE-train": 280, "CRFO": 32}, "elapsed": 0.0}
+{"epoch": 1, "loss": 0.62497, "dice_disc": 0.87818, "best": true, "vram_gb": 2.55205, "elapsed": 44.1}
+{"epoch": 2, "loss": 0.21784, "dice_disc": 0.92621, "best": true, "vram_gb": 2.55205, "elapsed": 71.1}
+{"epoch": 3, "loss": 0.07959, "dice_disc": 0.93728, "best": true, "vram_gb": 2.55205, "elapsed": 98.5}
+{"epoch": 4, "loss": 0.06205, "dice_disc": 0.93976, "best": true, "vram_gb": 2.55205, "elapsed": 125.7}
+{"epoch": 5, "loss": 0.05447, "dice_disc": 0.94256, "best": true, "vram_gb": 2.55205, "elapsed": 153.2}
+{"epoch": 6, "loss": 0.04992, "dice_disc": 0.94394, "best": true, "vram_gb": 2.55205, "elapsed": 184.9}
+{"epoch": 7, "loss": 0.04718, "dice_disc": 0.94483, "best": true, "vram_gb": 2.55205, "elapsed": 218.9}
+{"epoch": 8, "loss": 0.04553, "dice_disc": 0.94559, "best": true, "vram_gb": 2.55205, "elapsed": 249.4}
+{"epoch": 9, "loss": 0.04273, "dice_disc": 0.94673, "best": true, "vram_gb": 2.55205, "elapsed": 280.6}
+{"epoch": 10, "loss": 0.0394, "dice_disc": 0.94697, "best": true, "vram_gb": 2.55205, "elapsed": 316.6}
+{"epoch": 11, "loss": 0.04095, "dice_disc": 0.94724, "best": true, "vram_gb": 2.55205, "elapsed": 350.5}
+{"epoch": 12, "loss": 0.04031, "dice_disc": 0.94758, "best": true, "vram_gb": 2.55205, "elapsed": 378.3}

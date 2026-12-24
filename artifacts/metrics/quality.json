@@ -1,0 +1,92 @@
+{
+  "limits": {
+    "sharpness": [
+      0.09086648821830749,
+      0.11791469931602479,
+      null,
+      null
+    ],
+    "contrast": [
+      0.01163408812135458,
+      0.015547320432960986,
+      null,
+      null
+    ],
+    "evenness": [
+      0.05,
+      0.2561467707157135,
+      null,
+      null
+    ],
+    "coverage": [
+      0.25,
+      0.7003564453125,
+      null,
+      null
+    ],
+    "redness": [
+      0.3333330452442169,
+      0.41777583360672,
+      null,
+      null
+    ],
+    "brightness": [
+      0.17195600986480714,
+      0.22670067548751832,
+      0.9056068658828735,
+      0.97
+    ]
+  },
+  "hygd": {
+    "n": 747,
+    "sharpness_spearman": 0.40317993692393395,
+    "contrast_spearman": 0.4320132480458578,
+    "laplacian_spearman": 0.2287253337148962,
+    "expert_score_by_status": {
+      "good": {
+        "n": 550,
+        "mean": 6.1048
+      },
+      "usable": {
+        "n": 193,
+        "mean": 5.378031088082902
+      },
+      "reject": {
+        "n": 4,
+        "mean": 3.7300000000000004
+      }
+    }
+  },
+  "damage": {
+    "none": {
+      "rejected": 0.0,
+      "flagged": 0.11333333333333333,
+      "laplacian_rejected": 0.15333333333333332
+    },
+    "out of focus": {
+      "rejected": 0.92,
+      "flagged": 1.0,
+      "laplacian_rejected": 1.0
+    },
+    "underexposed": {
+      "rejected": 1.0,
+      "flagged": 1.0,
+      "laplacian_rejected": 1.0
+    },
+    "overexposed": {
+      "rejected": 0.76,
+      "flagged": 0.92,
+      "laplacian_rejected": 0.0
+    },
+    "washed out": {
+      "rejected": 1.0,
+      "flagged": 1.0,
+      "laplacian_rejected": 0.0
+    },
+    "not a fundus": {
+      "rejected": 1.0,
+      "flagged": 1.0,
+      "laplacian_rejected": 0.21333333333333335
+    }
+  }
+}

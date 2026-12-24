@@ -1,17 +1,20 @@
+.venv/
 __pycache__/
+.pytest_cache/
 *.pyc
-*.pyo
-*.pyd
-*.ipynb_checkpoints
-*.DS_Store
-.env
-.venv
-*.log
-.vscode/
-__results__/
-datasets/
-cdr_src/
-test_sets/
-cdr_src/
-cdr_src/
-test_sets/
+/data/
+/var/
+/_original/
+artifacts/logs/
+artifacts/metrics/*.npy
+artifacts/metrics/*_uids.json
+# One row per photograph, with diagnoses from the datasets. evaluate.py --predict recreates them.
+artifacts/metrics/pred_*.csv
+# Comparison models. The application does not use them.
+artifacts/models/fusion_b.pt
+artifacts/models/local_only.pt
+artifacts/models/global_only.pt
+artifacts/models/no_masks.pt
+.claude/
+# Patient photographs. Not every dataset allows redistribution; scripts/build_samples.py recreates them.
+/samples/

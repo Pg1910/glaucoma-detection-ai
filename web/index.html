@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlaucFusion</title>
+<meta name="description" content="Glaucoma screening from retinal photographs">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/" data-link>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="6" fill="currentColor"/></svg>
+    GlaucFusion
+  </a>
+  <nav aria-label="Main">
+    <a href="/" data-link>Examine</a>
+    <a href="/cases" data-link>Cases</a>
+    <a href="/evidence" data-link>Evidence</a>
+    <a href="/method" data-link>How it works</a>
+  </nav>
+  <p class="engine" id="engine" role="status">Connecting</p>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot">Research software. It is not a medical device, and a clinician must confirm every result. Photographs stay on this computer.</footer>
+<div class="tip" id="tip" role="presentation" hidden></div>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+{
+  "images": 17433,
+  "unreadable": 0,
+  "near_duplicates": 1886,
+  "label_conflicts": 48,
+  "excluded": 1921,
+  "max_splits_per_group": 1,
+  "by_split": {
+    "external": {
+      "DRISHTI-GS": {
+        "negative": 31,
+        "positive": 70,
+        "suspect": 0,
+        "patients": 101
+      },
+      "HYGD": {
+        "negative": 199,
+        "positive": 548,
+        "suspect": 0,
+        "patients": 283
+      },
+      "PAPILA": {
+        "negative": 333,
+        "positive": 87,
+        "suspect": 68,
+        "patients": 244
+      },
+      "REFUGE-val": {
+        "negative": 360,
+        "positive": 40,
+        "suspect": 0,
+        "patients": 399
+      }
+    },
+    "test": {
+      "AIROGS": {
+        "negative": 381,
+        "positive": 382,
+        "suspect": 0,
+        "patients": 763
+      },
+      "BEH": {
+        "negative": 49,
+        "positive": 19,
+        "suspect": 0,
+        "patients": 68
+      },
+      "CRFO": {
+        "negative": 6,
+        "positive": 10,
+        "suspect": 0,
+        "patients": 8
+      },
+      "FIVES": {
+        "negative": 44,
+        "positive": 27,
+        "suspect": 0,
+        "patients": 71
+      },
+      "G1020": {
+        "negative": 130,
+        "positive": 53,
+        "suspect": 0,
+        "patients": 183
+      },
+      "HRF": {
+        "negative": 3,
+        "positive": 3,
+        "suspect": 0,
+        "patients": 6
+      },
+      "LES-AV": {
+        "negative": 2,
+        "positive": 2,
+        "suspect": 0,
+        "patients": 4
+      },
+      "ODIR": {
+        "negative": 746,
+        "positive": 51,
+        "suspect": 0,
+        "patients": 498
+      },
+      "ORIGA": {
+        "negative": 87,
+        "positive": 30,
+        "suspect": 0,
+        "patients": 117
+      },
+      "REFUGE-train": {
+        "negative": 65,
+        "positive": 7,
+        "suspect": 0,
+        "patients": 72
+      },
+      "SJCHOI": {
+        "negative": 51,
+        "positive": 18,
+        "suspect": 0,
+        "patients": 69
+      }
+    },
+    "train": {
+      "AIROGS": {
+        "negative": 3950,
+        "positive": 2478,
+        "suspect": 0,
+        "patients": 6428
+      },
+      "BEH": {
+        "negative": 190,
+        "positive": 55,
+        "suspect": 0,
+        "patients": 242
+      },
+      "CRFO": {
+        "negative": 20,
+        "positive": 29,
+        "suspect": 0,
+        "patients": 28
+      },
+      "FIVES": {
+        "negative": 170,
+        "positive": 100,
+        "suspect": 0,
+        "patients": 270
+      },
+      "G1020": {
+        "negative": 507,
+        "positive": 206,
+        "suspect": 0,
+        "patients": 713
+      },
+      "HRF": {
+        "negative": 10,
+        "positive": 10,
+        "suspect": 0,
+        "patients": 20
+      },
+      "LES-AV": {
+        "negative": 8,
+        "positive": 8,
+        "suspect": 0,
+        "patients": 16
+      },
+      "ODIR": {
+        "negative": 2896,
+        "positive": 206,
+        "suspect": 0,
+        "patients": 1937
+      },
+      "ORIGA": {
+        "negative": 337,
+        "positive": 118,
+        "suspect": 0,
+        "patients": 455
+      },
+      "REFUGE-train": {
+        "negative": 252,
+        "positive": 28,
+        "suspect": 0,
+        "patients": 280
+      },
+      "SJCHOI": {
+        "negative": 198,
+        "positive": 67,
+        "suspect": 0,
+        "patients": 265
+      }
+    },
+    "val": {
+      "AIROGS": {
+        "negative": 383,
+        "positive": 379,
+        "suspect": 0,
+        "patients": 762
+      },
+      "BEH": {
+        "negative": 32,
+        "positive": 11,
+        "suspect": 0,
+        "patients": 43
+      },
+      "CRFO": {
+        "negative": 1,
+        "positive": 5,
+        "suspect": 0,
+        "patients": 4
+      },
+      "FIVES": {
+        "negative": 29,
+        "positive": 18,
+        "suspect": 0,
+        "patients": 47
+      },
+      "G1020": {
+        "negative": 87,
+        "positive": 36,
+        "suspect": 0,
+        "patients": 123
+      },
+      "HRF": {
+        "negative": 2,
+        "positive": 2,
+        "suspect": 0,
+        "patients": 4
+      },
+      "LES-AV": {
+        "negative": 1,
+        "positive": 1,
+        "suspect": 0,
+        "patients": 2
+      },
+      "ODIR": {
+        "negative": 498,
+        "positive": 32,
+        "suspect": 0,
+        "patients": 332
+      },
+      "ORIGA": {
+        "negative": 57,
+        "positive": 20,
+        "suspect": 0,
+        "patients": 77
+      },
+      "REFUGE-train": {
+        "negative": 43,
+        "positive": 5,
+        "suspect": 0,
+        "patients": 48
+      },
+      "SJCHOI": {
+        "negative": 34,
+        "positive": 12,
+        "suspect": 0,
+        "patients": 46
+      }
+    }
+  }
+}

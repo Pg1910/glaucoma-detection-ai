@@ -1,0 +1,14 @@
+{
+  "validation": {
+    "images": 770,
+    "copies_in_train": 192,
+    "glaucoma_copies": 187
+  },
+  "test": {
+    "images": 770,
+    "copies_in_train": 184,
+    "glaucoma_copies": 174
+  },
+  "train_internal_copies": 1208,
+  "hygd_random_split_val_images_with_patient_in_train": 0.8533333333333334
+}
